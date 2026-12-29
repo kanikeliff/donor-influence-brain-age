@@ -1,4 +1,3 @@
-# donor-influence-brain-age
 # Donor influence on brain age models
 
 **Status: work in progress.**

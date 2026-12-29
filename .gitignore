@@ -1,0 +1,7 @@
+# never commit the data or anything derived from individual donors
+*.h5ad
+data/
+pseudobulk/
+results/
+__pycache__/
+.venv/
