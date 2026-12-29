@@ -5,3 +5,9 @@ pseudobulk/
 results/
 __pycache__/
 .venv/
+
+cell_fractions.csv
+donors.csv
+
+cell_fractions.csv
+donors.csv
